@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Omar Mentash's portfolio: computer and communication engineering student, web developer and designer.">
+<meta property="og:title" content="Omar Mentash - Portfolio">
+<meta property="og:description" content="Engineering student, web developer and designer.">
+<title>Omar Mentash - Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="Untitled_logo_1_free-file-removebg-preview.png">
+<script>document.documentElement.dataset.theme=localStorage.getItem('theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')</script>
+</head>
+<body>
+<div id="scroll-progress"></div>
+<a class="skip" href="#about">Skip to content</a>
+
+<nav class="nav" aria-label="Main">
+  <div class="container nav-inner">
+    <a class="brand" href="#top">Omar Mentash</a>
+    <ul id="menu">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-tools">
+      <button class="icon-btn" id="theme-toggle" aria-label="Switch to dark mode"><i class="fas fa-moon"></i></button>
+      <button class="icon-btn hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><i class="fas fa-bars"></i></button>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="glow" aria-hidden="true"></div>
+  <canvas id="net" aria-hidden="true"></canvas>
+  <div class="container hero-inner">
+    <p class="ping" aria-hidden="true"><span></span>online &middot; <b id="ms">12</b> ms</p>
+    <p class="hero-role">Computer &amp; Communication Engineering student</p>
+    <h1 aria-label="Omar Mentash">Omar Mentash</h1>
+    <p class="hero-sub">I build websites, edit video and design visuals. Currently studying at <strong class="grad">Mansoura National University</strong>.</p>
+    <p id="tagline" aria-label="Networking Engineer, Web Developer, Designer, Video Editor"></p>
+    <div class="cta">
+      <a href="#projects" class="btn btn-primary">View my projects</a>
+      <a href="#contact" class="btn btn-ghost">Contact me</a>
+    </div>
+  </div>
+</header>
+
+<div class="marquee" aria-hidden="true"><div class="marquee-track"><span>Web Development</span><span>Video Editing</span><span>Photo Editing</span><span>3D &amp; Drafting</span><span>Networking</span><span>IoT</span><span>Web Development</span><span>Video Editing</span><span>Photo Editing</span><span>3D &amp; Drafting</span><span>Networking</span><span>IoT</span></div></div>
+<main>
+<section id="about" class="section">
+  <div class="container">
+    <h2>About me</h2>
+    <article class="card about-card">
+      <div class="ac-photo">
+        <div class="ac-ring"><img src="Screenshot 2025-01-05 2241351.png" alt="Portrait of Omar Mentash" class="personal-pic" width="260" height="320"></div>
+        <span class="ac-tag t1">Networking</span>
+        <span class="ac-tag t2">Web</span>
+        <span class="ac-tag t3">Design</span>
+      </div>
+      <div class="ac-body">
+        <h3>Omar Mentash</h3>
+        <p class="ac-role">Computer &amp; Communication Engineering student</p>
+        <p>Hi, I'm Omar. I love technology, web development and design. I make websites, edit videos and photos, and follow what's new in AI and virtual/augmented reality.</p>
+        <ul class="facts">
+          <li><a href="https://maps.app.goo.gl/vmtk634DKfcREFqH7" target="_blank" rel="noopener"><img src="location.png" alt="" class="icon"> <span><b>Location</b>Mansoura City, Egypt</span></a></li>
+          <li><a href="https://www.mansnu.edu.eg/mnu-cce" target="_blank" rel="noopener"><img src="education.png" alt="" class="icon"> <span><b>Education</b>Faculty of Engineering, <strong class="grad">Mansoura National University</strong></span></a></li>
+        </ul>
+        <div class="ac-cta">
+          <a href="#projects" class="btn btn-primary">View my projects</a>
+          <a href="#contact" class="btn btn-ghost">Contact me</a>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section id="skills" class="section alt">
+  <div class="container">
+    <h2>Skills</h2>
+    <article class="card net-feature">
+      <div class="net-intro">
+        <i class="fas fa-network-wired card-icon"></i>
+        <h3>Networking &amp; infrastructure</h3>
+        <p class="card-text">Skills from four networking courses. Open a course to see what I learned.</p>
+        <div class="cred">
+          <a class="btn btn-primary" href="https://www.credly.com/users/omar-mentash" target="_blank" rel="noopener"><i class="fas fa-award"></i>&nbsp; My badges on Credly</a>
+          <a class="btn btn-ghost" href="https://www.linkedin.com/in/omar-mentash/details/certifications/" target="_blank" rel="noopener"><i class="fab fa-linkedin-in"></i>&nbsp; Certificates on LinkedIn</a>
+        </div>
+      </div>
+      <div class="acc">
+        <div class="acc-item open">
+          <button class="acc-btn" aria-expanded="true" aria-controls="acc0"><span>Network Support and Security</span><i class="fas fa-chevron-down"></i></button>
+          <div class="acc-panel" id="acc0"><div><ul class="chips"><li>Network security fundamentals</li><li>Common threats and vulnerabilities</li><li>Firewalls and access control</li><li>Wireless network security</li><li>Monitoring and securing devices</li></ul></div></div>
+        </div>
+        <div class="acc-item">
+          <button class="acc-btn" aria-expanded="false" aria-controls="acc1"><span>Networking Devices and Initial Configuration</span><i class="fas fa-chevron-down"></i></button>
+          <div class="acc-panel" id="acc1"><div><ul class="chips"><li>Switches and routers</li><li>Command-line interface (CLI)</li><li>Initial device configuration</li><li>Device access and passwords</li><li>Verifying configurations</li></ul></div></div>
+        </div>
+        <div class="acc-item">
+          <button class="acc-btn" aria-expanded="false" aria-controls="acc2"><span>Network Addressing and Basic Troubleshooting</span><i class="fas fa-chevron-down"></i></button>
+          <div class="acc-panel" id="acc2"><div><ul class="chips"><li>IPv4 and IPv6 addressing</li><li>Subnetting</li><li>DHCP and DNS basics</li><li>Ping and traceroute</li><li>Troubleshooting methodology</li></ul></div></div>
+        </div>
+        <div class="acc-item">
+          <button class="acc-btn" aria-expanded="false" aria-controls="acc3"><span>Network Technician Career Path</span><i class="fas fa-chevron-down"></i></button>
+          <div class="acc-panel" id="acc3"><div><ul class="chips"><li>Networking fundamentals</li><li>OSI and TCP/IP models</li><li>Cabling and connectivity</li><li>Hands-on network setup</li><li>Technician support workflows</li></ul></div></div>
+        </div>
+      </div>
+    </article>
+    <div class="skills-grid">
+      <article class="card">
+        <h3>Web development</h3>
+        <div class="meter"><div class="meter-label"><span>HTML &amp; CSS</span><span>90%</span></div><div class="track"><div class="fill" data-w="90"></div></div></div>
+        <div class="meter"><div class="meter-label"><span>JavaScript</span><span>70%</span></div><div class="track"><div class="fill" data-w="70"></div></div></div>
+      </article>
+      <article class="card">
+        <i class="fas fa-microchip card-icon"></i>
+        <h3>IoT &amp; hardware prototyping</h3>
+        <p class="card-text">Designing and prototyping connected devices and electronics.</p>
+      </article>
+      <article class="card">
+        <h3>Design &amp; editing</h3>
+        <p class="group">Video</p>
+        <ul class="chips"><li><img src="premiere-pro.png" alt="" class="icon"> Premiere Pro</li><li><img src="icons8-filmora-480.png" alt="" class="icon"> Filmora</li></ul>
+        <p class="group">Photo</p>
+        <ul class="chips"><li><img src="photoshop.png" alt="" class="icon"> Photoshop</li></ul>
+        <p class="group">3D &amp; drafting</p>
+        <ul class="chips"><li><img src="icons8-google-sketchup-400.png" alt="" class="icon"> SketchUp</li><li><img src="autocad-logo.png" alt="" class="icon"> AutoCAD</li></ul>
+      </article>
+      <article class="card">
+        <h3>Productivity</h3>
+        <p class="group">Microsoft Office</p>
+        <ul class="chips"><li><img src="icons8-powerpoint-480.png" alt="" class="icon"> PowerPoint</li><li><img src="icons8-word-480.png" alt="" class="icon"> Word</li><li><img src="icons8-excel-240.png" alt="" class="icon"> Excel</li></ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="projects" class="section">
+  <div class="container">
+    <h2>Projects</h2>
+    <p class="lead">Select a project image to view it full size.</p>
+    <div class="projects-grid">
+      <article class="project">
+        <button class="thumb" aria-label="Enlarge Portfolio Website image"><img src="Screenshot 2025-01-06 023347.png" alt="Portfolio Website screenshot" loading="lazy"></button>
+        <h3>Portfolio website</h3>
+        <p>A personal portfolio that showcases my skills and projects.</p>
+      </article>
+      <article class="project">
+        <button class="thumb" aria-label="Enlarge Web Development Projects image"><img src="Screenshot 2025-01-06 022200.png" alt="Web development project screenshot" loading="lazy"></button>
+        <h3>Web development projects</h3>
+        <p>Responsive websites built with HTML and CSS, focused on clean design.</p>
+      </article>
+      <article class="project">
+        <button class="thumb" aria-label="Enlarge Photo Editing image"><img src="Screenshot 2025-01-06 0241012.png" alt="Photo editing work" loading="lazy"></button>
+        <h3>Photo editing</h3>
+        <p>Visuals enhanced and designed in Photoshop for personal and academic use.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="interests" class="section alt">
+  <div class="container">
+    <h2>Interests</h2>
+    <div class="interests-grid">
+      <div class="interest"><i class="fas fa-laptop-code"></i><h3>Technology</h3><p>AI, VR/AR, smartphones and computers</p></div>
+      <div class="interest"><i class="fas fa-film"></i><h3>Anime &amp; manga</h3><p>Anime, manga and manhwa</p></div>
+      <div class="interest"><i class="fas fa-dumbbell"></i><h3>Fitness</h3><p>Staying fit and healthy</p></div>
+      <div class="interest"><i class="fas fa-book"></i><h3>Reading</h3><p>Exploring new worlds through books</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="quotes" class="section">
+  <div class="container">
+    <h2>Quotes I like</h2>
+    <div class="carousel" aria-live="polite">
+      <figure class="quote active"><blockquote>The future belongs to those who believe in the beauty of their dreams.</blockquote><figcaption>Eleanor Roosevelt</figcaption></figure>
+      <figure class="quote"><blockquote>Success is the sum of small efforts, repeated day in and day out.</blockquote><figcaption>Robert Collier</figcaption></figure>
+      <figure class="quote"><blockquote>The only way to do great work is to love what you do.</blockquote><figcaption>Steve Jobs</figcaption></figure>
+      <figure class="quote"><blockquote>Innovation distinguishes between a leader and a follower.</blockquote><figcaption>Steve Jobs</figcaption></figure>
+    </div>
+    <div class="dots" role="group" aria-label="Choose a quote"></div>
+  </div>
+</section>
+
+<section id="contact" class="section alt">
+  <div class="container contact">
+    <div>
+      <h2>Contact</h2>
+      <p>Have a project or question? Send a message or reach me directly.</p>
+      <p class="mail"><i class="fas fa-envelope"></i> <a href="mailto:omentash@gmail.com">omentash@gmail.com</a></p>
+      <div class="social-links">
+        <a href="https://www.linkedin.com/in/omar-mentash/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        <a href="https://www.facebook.com/omar.mentash1" target="_blank" rel="noopener" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+        <a href="https://www.instagram.com/omar.mentash" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="https://www.threads.com/@omar.mentash" target="_blank" rel="noopener" aria-label="Threads"><svg viewBox="0 0 448 512" width="20" height="20" fill="currentColor"><path d="M331.5 235.7c2.2 .9 4.2 1.9 6.3 2.8c29.2 14.1 50.6 35.2 61.8 61.4c15.7 36.5 17.2 95.8-30.3 143.2c-36.2 36.2-80.3 52.5-142.6 53h-.3c-70.2-.5-124.1-24.1-160.4-70.2c-32.3-41-48.9-98.1-49.5-169.6V256v-.2C17 184.3 33.6 127.2 65.9 86.2C102.2 40.1 156.2 16.5 226.4 16h.3c70.3 .5 124.9 24 162.3 69.9c18.4 22.7 32 50 40.6 81.7l-40.4 10.8c-7.1-25.8-17.8-47.8-32.2-65.4c-29.2-35.8-73-54.2-130.5-54.6c-57 .5-100.1 18.8-128.2 54.4C72.1 146.1 58.5 194.3 58 256c.5 61.7 14.1 109.9 40.3 143.3c28 35.6 71.2 53.9 128.2 54.4c51.4-.4 85.4-12.6 113.7-40.9c32.3-32.2 31.7-71.8 21.4-95.9c-6.1-14.2-17.1-26-31.9-34.9c-3.7 26.9-11.8 48.3-24.7 64.8c-17.1 21.8-41.4 33.6-72.7 35.3c-23.6 1.3-46.3-4.4-63.9-16c-20.8-13.8-33-34.8-34.3-59.3c-2.5-48.3 35.7-83 95.2-86.4c21.1-1.2 40.9-.3 59.2 2.8c-2.4-14.8-7.3-26.6-14.6-35.2c-10-11.7-25.6-17.7-46.2-17.8H227c-16.6 0-39 4.6-53.3 26.3l-34.4-23.6c19.2-29.1 50.3-45.1 87.8-45.1h.8c62.6 .4 99.9 39.5 103.7 107.7l-.2 .2zm-156 68.8c1.3 25.1 28.4 36.8 54.6 35.3c25.6-1.4 54.6-11.4 59.5-73.2c-13.2-2.9-27.8-4.4-43.4-4.4c-4.8 0-9.6 .1-14.4 .4c-42.9 2.4-57.2 23.2-56.2 41.8l-.1 .1z"/></svg></a>
+      </div>
+    </div>
+    <form action="https://formspree.io/f/movvprjn" method="POST">
+      <label>Name<input type="text" name="name" autocomplete="name" required></label>
+      <label>Email<input type="email" name="email" autocomplete="email" required></label>
+      <label>Message<textarea name="message" rows="5" required></textarea></label>
+      <button type="submit" class="btn btn-primary">Send message</button>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer><div class="container foot"><p>&copy; 2025 Omar Mentash. All rights reserved.</p><p>Designed and built by Omar</p></div></footer>
+
+<nav class="rail" aria-label="Page sections">
+  <span class="rail-line"><i class="rail-fill"></i></span>
+  <a href="#top" data-label="Home" aria-label="Home"></a>
+  <a href="#about" data-label="About" aria-label="About"></a>
+  <a href="#skills" data-label="Skills" aria-label="Skills"></a>
+  <a href="#projects" data-label="Projects" aria-label="Projects"></a>
+  <a href="#interests" data-label="Interests" aria-label="Interests"></a>
+  <a href="#quotes" data-label="Quotes" aria-label="Quotes"></a>
+  <a href="#contact" data-label="Contact" aria-label="Contact"></a>
+  <i class="rail-pkt" aria-hidden="true"></i>
+</nav>
+
+<button id="back-to-top" aria-label="Back to top"><i class="fas fa-arrow-up"></i></button>
+
+<div id="image-modal" class="modal" role="dialog" aria-modal="true" aria-label="Project image" hidden>
+  <button class="close-modal" aria-label="Close image">&times;</button>
+  <img id="modal-image" alt="">
+</div>
+<script src="script.js"></script>
+</body>
+</html>
